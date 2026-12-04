@@ -29,7 +29,7 @@ The model showcases the mechanical structure and overall configuration of a smal
 3D assembly and visual appearance development completed.
 
 ## Gallery
-![1U CubeSat Isometric View](CubeSat.png)
+![1U CubeSat Isometric View](CubeSat.PNG)
 
 
 ---
