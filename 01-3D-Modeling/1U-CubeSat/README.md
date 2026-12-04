@@ -15,7 +15,7 @@ The model showcases the mechanical structure and overall configuration of a smal
 - External cover and panel components
 - Solar panel surfaces with engraved cell patterns
 - Filleted structural edges
-- Applied material appearances for visualization
+
 
 ## Project Objectives
 
