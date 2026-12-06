@@ -22,6 +22,8 @@ I am passionate about mechanical design, 3D modeling, and engineering drafting. 
 
 ## My Projects
 
-Project showcases coming soon!
+1U-CubeSattelite
+One-Axis Clinostat (To be Uploaded)
+Turbojet Engine (To be Uploaded)
 
 Thank you for visiting my portfolio!
