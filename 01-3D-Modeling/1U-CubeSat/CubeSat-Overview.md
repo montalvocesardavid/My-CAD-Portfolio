@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project features a 3D CAD model of a 1U CubeSat developed using SOLIDWORKS.
+A group project for our course where we are tasked to create a funtioonal model cubesattelite. I was tasked to lead the structure subsystem where I am responsible for designing and fabricating the structure of the device. SolidWorks and 3D priting was utilized to design and fabricate the device.
 
 The model showcases the mechanical structure and overall configuration of a small satellite, including its structural frame, external panels, and solar panel surfaces.
 
