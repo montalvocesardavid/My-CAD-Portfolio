@@ -13,7 +13,7 @@ focusing on creating essential parts such as the fans.
 All credit for the original design goes to the video's author.
 
 ![Turbo Jet Engine 3D Model](Turbo Jet Engine Model.PNG)
-![Turbo Jet Engine 3D Model](Turbo Jet Engine Engr Draw.PNG)
+![Turbo Jet Engine Engineering Drawing](TurboJetEngineEngrDraw.PNG)
 
 
 ## Disclaimer
