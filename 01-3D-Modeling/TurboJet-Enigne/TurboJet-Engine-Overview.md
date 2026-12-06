@@ -12,14 +12,7 @@ focusing on creating essential parts such as the fans.
 
 All credit for the original design goes to the video's author.
 
-## Repository Structure
-
-```
-.
-├── models/        # Source and export files (STL, STEP, etc.)
-├── images/        # Renders and screenshots
-└── README.md
-```
+![TurboJet Engine 3D model] (Turbo Jet Engine Model.PNG)
 
 
 ## Disclaimer
