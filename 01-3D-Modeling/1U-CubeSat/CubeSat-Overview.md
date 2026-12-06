@@ -32,7 +32,7 @@ The model showcases the mechanical structure and overall configuration of a smal
 
 ![1U CubeSat Isometric View](CubeSat.PNG)
 ![1U CubeSat Engineering Drawing](CubesatDrw.PNG)
-![3D Printed 1U CubeSat](CubeSatFabri.PNG)
+![3D Printed 1U CubeSat](CubeSatFabri.png)
 
 ---
 
