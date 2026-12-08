@@ -34,3 +34,8 @@ Create a compact, lightweight payload that is located within the nose cone of th
 
 - **Redesign the supports:** the structure, especially the PCBs that mount and support the components, needs a full redesign
 - **Choose smaller components:** space inside the payload is very limited
+
+## Gallery
+![Payload 3D - Model](AssemblyPayload.PNG)
+![Payload Drawing](PayloadDWG.PNG)
+![Payload Fabricated](Fabricated.PNG)
