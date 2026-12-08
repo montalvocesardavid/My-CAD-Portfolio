@@ -37,4 +37,6 @@ SOLIDWORKS · Mechanical fabrication · Embedded C++ (Arduino, ESP8266) · Senso
 
 ## Gallery
 ![One-Axis Clinostat 3D-Model](ClinostatPicture.PNG)
+![One-Axis Clinostat Drawing](ClinostatDWG.PNG)
+![One-Axis Clinostat Fabricated](One-AxisClinostatFabri.png)
 
