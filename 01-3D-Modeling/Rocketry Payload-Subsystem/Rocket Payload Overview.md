@@ -39,3 +39,4 @@ Create a compact, lightweight payload that is located within the nose cone of th
 ![Payload 3D - Model](AssemblyPayload.PNG)
 ![Payload Drawing](PayloadDWG.PNG)
 ![Payload Fabricated](Fabricated.png)
+![Rocket](RocketProject.png)
