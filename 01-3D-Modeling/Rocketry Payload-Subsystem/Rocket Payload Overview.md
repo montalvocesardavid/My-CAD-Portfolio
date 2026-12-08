@@ -4,7 +4,7 @@ An academic project where I led the payload subsystem and designed and built a p
 
 ## Mission
 
-Create a compact, lightweight payload that reliably collects images and GPS telemetry during ascent, with built-in redundancy to safeguard mission success.
+Create a compact, lightweight payload that is located within the nose cone of the rocket and reliably collects images and GPS telemetry during ascent, with built-in redundancy to safeguard mission success.
 
 ## System Overview
 
