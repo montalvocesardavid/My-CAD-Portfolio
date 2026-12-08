@@ -36,3 +36,5 @@ Both differences were statistically significant (Welch's t-test, p < 0.001). Cli
 SOLIDWORKS · Mechanical fabrication · Embedded C++ (Arduino, ESP8266) · Sensor calibration · Regression and statistical analysis · ImageJ
 
 ## Gallery
+![One-Axis Clinostat 3D-Model](Clinostat Picture.PNG)
+
